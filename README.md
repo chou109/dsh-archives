@@ -1,10 +1,10 @@
-# dsh-archives — retired (superseded by DSH 0.2)
+# dsh-archives — retired
 
 English | [中文](README.zh.md)
 
-> **Status: retired.** DeepSeek Harness 0.2 ships a complete archived-session feature in
-> `@deepseek-ai/dsh-client-ui-workspace`. This plugin is **not adapted** for 0.2.x and
-> must not be installed there. It is kept only as a reference for DSH 0.1.x.
+DSH 0.2.x and 0.3.0 include native archive and restore actions. **Do not install this plugin.** The source remains available for 0.1.x reference.
+
+Checked the workspace APIs in `0.3.0-rc.1` through `rc.5`. Use the session menu to archive or restore one session, or choose **Archive all sessions** in the workspace menu. If the old plugin is still active, disable its loader entry and restart DSH. Keep your session data.
 
 ## Why it is retired
 
